@@ -49,7 +49,7 @@ const Home: React.FC = () => {
             </Link>
 
             <a
-              href="src/Marimuthu-resume.pdf"
+              href="/Marimuthu-Resume.pdf"
               download="Marimuthu-Resume.pdf"
               className="w-full sm:w-auto px-10 py-5 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-bold rounded-2xl transition-all hover:bg-slate-50 dark:hover:bg-white/10 active:scale-95 text-center shadow-sm"
             >

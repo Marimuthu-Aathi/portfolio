@@ -24,7 +24,7 @@ const Experience: React.FC = () => {
           <div key={`${item.company}-${item.role}-${index}`} className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
             {/* Pulsing Timeline Node */}
             <div className="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-white dark:bg-[#0a0a0a] dark:border-white/10 text-primary-500 shadow-sm shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-transform group-hover:scale-125 duration-500">
-               <div className="w-3 h-3 rounded-full bg-primary-500 animate-pulse"></div>
+              <div className="w-3 h-3 rounded-full bg-primary-500 animate-pulse"></div>
             </div>
 
             {/* Content Card */}
@@ -37,7 +37,7 @@ const Experience: React.FC = () => {
               </div>
               <h3 className="text-2xl font-display font-black text-slate-900 dark:text-white mb-1">{item.role}</h3>
               <p className="text-lg text-slate-500 dark:text-slate-400 font-medium mb-6">{item.company}</p>
-              
+
               <ul className="space-y-4">
                 {item.description.map((desc, i) => (
                   <li key={i} className="text-base text-slate-600 dark:text-slate-400 leading-relaxed font-light flex items-start gap-3">

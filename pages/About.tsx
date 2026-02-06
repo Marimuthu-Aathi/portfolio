@@ -17,7 +17,7 @@ const About: React.FC = () => {
           <div className="absolute inset-0 bg-primary-500/20 rounded-[3rem] blur-2xl transform scale-90 group-hover:scale-100 transition-transform duration-700"></div>
           <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-[3rem] overflow-hidden border-[12px] border-white dark:border-white/5 shadow-2xl z-10 bg-slate-200 dark:bg-white/10">
             <img
-              src="src/image.png"
+              src="/image.png"
               alt="Marimuthu Professional Portrait"
               className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
             />
