@@ -5,13 +5,13 @@ import { IconRenderer } from '../components/Icons';
 
 const SKILL_LEVELS = [
   { name: 'C# (.NET 6/7, .NET Core)', level: 90 },
-  { name: 'REST API / Microservices', level: 85 },
-  { name: 'ADO.NET / EF / LINQ', level: 80 },
-  { name: 'HTML5, CSS3, JavaScript', level: 88 },
+  { name: 'REST API / Microservices', level: 90 },
+  { name: 'ADO.NET / EF / LINQ', level: 90 },
+  { name: 'HTML5, CSS3, JavaScript', level: 95 },
   { name: 'Microsoft Azure', level: 75 },
-  { name: 'SQL Server', level: 82 },
-  { name: 'Angular', level: 70 },
-  { name: 'React', level: 72 },
+  { name: 'SQL Server', level: 85 },
+  { name: 'Angular', level: 80 },
+  { name: 'React', level: 70 },
 ];
 
 const Home: React.FC = () => {
